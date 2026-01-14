@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book a Demo – Arcana Solutions</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-M7guu6Kf+6rZsaGjtP+Y7cbfjfL3l/eRlaRykzYEQPv8ba+xELURvFvOiNt9K4yBO5EdKDzyHujY7W6X8L0/lg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation bar -->
+    <header>
+      <nav class="nav container">
+        <div class="logo">Arcana Solutions</div>
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="onboarding.html">Onboarding</a></li>
+        </ul>
+        <a href="demo.html" class="cta-nav">Book a Demo</a>
+      </nav>
+    </header>
+
+    <!-- Demo form section -->
+    <section class="form-section">
+      <div class="container">
+        <h2>Book a Demo</h2>
+        <p class="subtitle">See how Arcana Solutions can help your business grow</p>
+        <form class="form-container">
+          <div class="form-group">
+            <label for="business-name">Business Name *</label>
+            <input type="text" id="business-name" name="business-name" required />
+          </div>
+          <div class="form-group">
+            <label for="industry">Industry *</label>
+            <select id="industry" name="industry" required>
+              <option value="" disabled selected>Select your industry</option>
+              <option value="barber">Barbers &amp; Salons</option>
+              <option value="clinic">Clinics</option>
+              <option value="auto">Auto Shops</option>
+              <option value="gym">Gyms</option>
+              <option value="services">Local Services</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 123‑4567" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="you@business.com" required />
+          </div>
+          <div class="form-group">
+            <label for="current-method">Current Booking Method *</label>
+            <input type="text" id="current-method" name="current-method" placeholder="e.g., Phone calls, Paper calendar, etc." required />
+          </div>
+          <div class="form-group">
+            <label for="challenge">Biggest Challenge *</label>
+            <select id="challenge" name="challenge" required>
+              <option value="" disabled selected>Select your biggest challenge</option>
+              <option value="no-shows">No‑shows</option>
+              <option value="double-booking">Double booking</option>
+              <option value="missed-calls">Missed calls</option>
+              <option value="manual-followup">Manual follow‑ups</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="demo-date">Preferred Demo Time</label>
+            <div style="display:flex; gap:1rem;">
+              <input type="date" id="demo-date" name="demo-date" style="flex:1;" />
+              <input type="time" id="demo-time" name="demo-time" style="flex:1;" />
+            </div>
+          </div>
+          <button type="submit" class="btn-submit">Schedule Demo</button>
+        </form>
+        <p class="form-note">We'll confirm your demo time within 24 hours.</p>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="onboarding-cta">
+      <h3>Have questions before you book?</h3>
+      <p>We're happy to chat. Reach out to us and we'll help you decide if Arcana Solutions is right for you.</p>
+      <a href="support.html#contact" class="cta-button">Contact Support</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-dark">
+      <div class="container">
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h4>Arcana Solutions</h4>
+            <p>Helping local businesses get more bookings and repeat customers.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="about.html">About</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="portfolio.html">Portfolio</a></li>
+              <li><a href="demo.html">Book Demo</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="support.html">Help Center</a></li>
+              <li><a href="onboarding.html">Onboarding</a></li>
+              <li><a href="support.html#contact">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <p><a href="mailto:support@arcanasolutions.com">support@arcanasolutions.com</a></p>
+            <p>(555) 123‑4567</p>
+            <div style="margin-top:0.5rem;">
+              <a href="#" aria-label="Facebook" style="margin-right:0.5rem;"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#" aria-label="Twitter" style="margin-right:0.5rem;"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="bottom-bar">© 2026 Arcana Solutions. All rights reserved. Developed by Basit.</div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
